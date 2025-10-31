@@ -1,0 +1,10 @@
+Select* FROM employee;
+Select department_name FROM department;
+Select employee_name, salary FROM Employee ORDER BY Salary DESC;
+Select Product_id, Product_name,price, Stock_quantity From Product Where Price between 100 and 500;
+Select order_id, order_date, employee_name From employee Join purchase On purchase.employee_id = employee.employee_id Where department_id = 4;
+Select * From Product Where product_name Like '%Chair%';
+Select * From Purchase Where Employee_id in (1,3,5);
+Select salary,AVG(salary),AS average_salary From employees:
+Select * From employee Where salary >60000 and hire_date >2022-03-01;
+Select *, Count(*) As Num_employees From Department Join Employee On department_id = employee.department_id Where department_id >1;  probably wrong :)
